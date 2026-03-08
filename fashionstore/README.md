@@ -1,4 +1,4 @@
-# Fashion Store (Indya-style)
+# Fashion Store (India-style)
 
 A Next.js fashion e-commerce front-end inspired by House of Indya: Indian ethnic wear catalog with a clean look, clear navigation, and easy browsing. Checkout is prepared (cart, Add to bag) but not yet connected to payments.
 
